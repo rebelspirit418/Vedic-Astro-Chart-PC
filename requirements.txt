@@ -1,0 +1,17 @@
+# Интерфейс
+PyQt6>=6.7
+# Астрономия (Swiss Ephemeris)
+pyswisseph>=2.10
+# Зависимости PyJHora, которые реально нужны программе
+numpy>=1.26
+pytz
+python-dateutil
+requests
+geopy
+geocoder
+# Часовые пояса и летнее время по координатам
+timezonefinder>=6.5
+tzdata
+# Саму библиотеку PyJHora ставим отдельно без зависимостей (у неё жёсткие пины,
+# которые не собираются на новых версиях Python):
+#   pip install --no-deps PyJHora==5.0.6
